@@ -1,0 +1,865 @@
+Year_Month,Product_ID,Product_Name,Category,Monthly_Units_Sold,Monthly_Revenue,Average_Price
+2024-01,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1173,58157.5,50.0
+2024-01,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,695,51495.0,75.0
+2024-01,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,305,162432.0,540.0
+2024-01,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1873,36854.0,20.0
+2024-01,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,862,42542.5,50.0
+2024-01,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,561,27442.5,50.0
+2024-01,SKU-107,Jira Masino Rice 25kg,Staples & Grains,180,433037.5,2450.0
+2024-01,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,642,104065.5,165.0
+2024-01,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,385,136368.0,360.0
+2024-01,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,503,151373.0,310.0
+2024-01,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,688,16853.75,25.0
+2024-01,SKU-112,Sugar 1kg,Cooking Essentials,783,81091.5,105.0
+2024-01,SKU-113,Tokla Gold Tea 250g,Beverages,459,72128.0,160.0
+2024-01,SKU-114,Coca-Cola 2.25L,Beverages,235,58025.0,250.0
+2024-01,SKU-115,Aquafina Mineral Water 1L,Beverages,515,12611.25,25.0
+2024-01,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,487,31242.25,65.0
+2024-01,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,386,51158.25,135.0
+2024-01,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,479,68715.5,145.0
+2024-01,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,972,62530.0,65.0
+2024-01,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,841,70516.0,85.0
+2024-01,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,927,63329.0,70.0
+2024-01,SKU-122,Century Garam Masala 100g,Spices & Condiments,422,49302.0,120.0
+2024-01,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,505,54164.0,110.0
+2024-01,SKU-124,Dabur Honey 250g,Spices & Condiments,277,79576.25,295.0
+2024-01,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1091,48075.75,45.0
+2024-01,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,985,38980.0,40.0
+2024-01,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,661,70834.5,110.0
+2024-01,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,205,137394.0,680.0
+2024-01,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,234,105018.0,460.0
+2024-01,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,272,131957.0,490.0
+2024-01,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,494,116676.0,240.0
+2024-01,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,367,68504.5,190.0
+2024-01,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,299,91000.5,310.0
+2024-01,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,341,26976.0,80.0
+2024-01,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,476,44678.5,95.0
+2024-01,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,293,46280.0,160.0
+2024-02,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1097,54087.5,50.0
+2024-02,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,629,46803.75,75.0
+2024-02,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,280,150336.0,540.0
+2024-02,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1688,33533.0,20.0
+2024-02,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,845,41857.5,50.0
+2024-02,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,512,24915.0,50.0
+2024-02,SKU-107,Jira Masino Rice 25kg,Staples & Grains,157,376565.0,2450.0
+2024-02,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,608,97696.5,165.0
+2024-02,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,331,117432.0,360.0
+2024-02,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,499,153512.0,310.0
+2024-02,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,624,15440.0,25.0
+2024-02,SKU-112,Sugar 1kg,Cooking Essentials,728,74996.25,105.0
+2024-02,SKU-113,Tokla Gold Tea 250g,Beverages,418,66528.0,160.0
+2024-02,SKU-114,Coca-Cola 2.25L,Beverages,217,53500.0,250.0
+2024-02,SKU-115,Aquafina Mineral Water 1L,Beverages,479,11906.25,25.0
+2024-02,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,437,28067.0,65.0
+2024-02,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,348,46669.5,135.0
+2024-02,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,470,66910.25,145.0
+2024-02,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,878,56439.5,65.0
+2024-02,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,797,67218.0,85.0
+2024-02,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,850,58947.0,70.0
+2024-02,SKU-122,Century Garam Masala 100g,Spices & Condiments,367,43590.0,120.0
+2024-02,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,460,50319.5,110.0
+2024-02,SKU-124,Dabur Honey 250g,Spices & Condiments,240,70136.25,295.0
+2024-02,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1004,44421.75,45.0
+2024-02,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,879,34992.0,40.0
+2024-02,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,607,65538.0,110.0
+2024-02,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,203,135116.0,680.0
+2024-02,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,231,105110.0,460.0
+2024-02,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,256,123553.5,490.0
+2024-02,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,441,104592.0,240.0
+2024-02,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,334,62928.0,190.0
+2024-02,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,303,93418.5,310.0
+2024-02,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,326,25500.0,80.0
+2024-02,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,435,40560.25,95.0
+2024-02,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,296,46960.0,160.0
+2024-03,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1311,63300.0,50.0
+2024-03,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,771,55541.25,75.0
+2024-03,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,371,191727.0,540.0
+2024-03,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,2027,39344.0,20.0
+2024-03,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,1022,49375.0,50.0
+2024-03,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,628,29920.0,50.0
+2024-03,SKU-107,Jira Masino Rice 25kg,Staples & Grains,198,463540.0,2450.0
+2024-03,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,722,114534.75,165.0
+2024-03,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,433,148932.0,360.0
+2024-03,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,623,184605.0,310.0
+2024-03,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,816,19423.75,25.0
+2024-03,SKU-112,Sugar 1kg,Cooking Essentials,925,92951.25,105.0
+2024-03,SKU-113,Tokla Gold Tea 250g,Beverages,530,80768.0,160.0
+2024-03,SKU-114,Coca-Cola 2.25L,Beverages,603,144475.0,250.0
+2024-03,SKU-115,Aquafina Mineral Water 1L,Beverages,1300,31441.25,25.0
+2024-03,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,526,33182.5,65.0
+2024-03,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,411,53028.0,135.0
+2024-03,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,552,77821.5,145.0
+2024-03,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1011,63056.5,65.0
+2024-03,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,894,72696.25,85.0
+2024-03,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,972,66073.0,70.0
+2024-03,SKU-122,Century Garam Masala 100g,Spices & Condiments,491,56388.0,120.0
+2024-03,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,580,61545.0,110.0
+2024-03,SKU-124,Dabur Honey 250g,Spices & Condiments,302,86095.75,295.0
+2024-03,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1304,55941.75,45.0
+2024-03,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1161,44766.0,40.0
+2024-03,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,758,79882.0,110.0
+2024-03,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,226,147866.0,680.0
+2024-03,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,258,114218.0,460.0
+2024-03,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,312,146314.0,490.0
+2024-03,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,583,134772.0,240.0
+2024-03,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,380,70186.0,190.0
+2024-03,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,352,104361.5,310.0
+2024-03,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,395,30504.0,80.0
+2024-03,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,534,48820.5,95.0
+2024-03,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,342,52376.0,160.0
+2024-04,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1230,59705.0,50.0
+2024-04,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,729,52488.75,75.0
+2024-04,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,324,169398.0,540.0
+2024-04,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1862,35914.0,20.0
+2024-04,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,940,45510.0,50.0
+2024-04,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,576,27740.0,50.0
+2024-04,SKU-107,Jira Masino Rice 25kg,Staples & Grains,171,404985.0,2450.0
+2024-04,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,668,106400.25,165.0
+2024-04,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,418,145530.0,360.0
+2024-04,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,576,170624.0,310.0
+2024-04,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,729,17507.5,25.0
+2024-04,SKU-112,Sugar 1kg,Cooking Essentials,843,85821.75,105.0
+2024-04,SKU-113,Tokla Gold Tea 250g,Beverages,499,76288.0,160.0
+2024-04,SKU-114,Coca-Cola 2.25L,Beverages,543,130787.5,250.0
+2024-04,SKU-115,Aquafina Mineral Water 1L,Beverages,1194,28887.5,25.0
+2024-04,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,477,30140.5,65.0
+2024-04,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,389,50240.25,135.0
+2024-04,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,487,68759.0,145.0
+2024-04,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1019,63186.5,65.0
+2024-04,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,878,71871.75,85.0
+2024-04,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,908,60746.0,70.0
+2024-04,SKU-122,Century Garam Masala 100g,Spices & Condiments,465,54174.0,120.0
+2024-04,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,543,57656.5,110.0
+2024-04,SKU-124,Dabur Honey 250g,Spices & Condiments,289,81921.5,295.0
+2024-04,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1185,51687.0,45.0
+2024-04,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1042,40408.0,40.0
+2024-04,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,731,77121.0,110.0
+2024-04,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,219,144636.0,680.0
+2024-04,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,248,109549.0,460.0
+2024-04,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,291,137567.5,490.0
+2024-04,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,520,120948.0,240.0
+2024-04,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,387,71278.5,190.0
+2024-04,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,331,98611.0,310.0
+2024-04,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,361,27928.0,80.0
+2024-04,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,499,46065.5,95.0
+2024-04,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,318,49392.0,160.0
+2024-05,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1140,56372.5,50.0
+2024-05,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,657,49177.5,75.0
+2024-05,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,306,162756.0,540.0
+2024-05,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1843,36401.0,20.0
+2024-05,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,872,43295.0,50.0
+2024-05,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,557,27532.5,50.0
+2024-05,SKU-107,Jira Masino Rice 25kg,Staples & Grains,169,409885.0,2450.0
+2024-05,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,604,98818.5,165.0
+2024-05,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,360,128754.0,360.0
+2024-05,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,514,158534.0,310.0
+2024-05,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,651,15992.5,25.0
+2024-05,SKU-112,Sugar 1kg,Cooking Essentials,770,78960.0,105.0
+2024-05,SKU-113,Tokla Gold Tea 250g,Beverages,447,70904.0,160.0
+2024-05,SKU-114,Coca-Cola 2.25L,Beverages,490,121837.5,250.0
+2024-05,SKU-115,Aquafina Mineral Water 1L,Beverages,1149,28572.5,25.0
+2024-05,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,475,30377.75,65.0
+2024-05,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,395,52278.75,135.0
+2024-05,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,462,66845.0,145.0
+2024-05,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,914,58535.75,65.0
+2024-05,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,835,69823.25,85.0
+2024-05,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,842,58030.0,70.0
+2024-05,SKU-122,Century Garam Masala 100g,Spices & Condiments,403,47658.0,120.0
+2024-05,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,517,55819.5,110.0
+2024-05,SKU-124,Dabur Honey 250g,Spices & Condiments,269,78219.25,295.0
+2024-05,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1190,52686.0,45.0
+2024-05,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,967,38548.0,40.0
+2024-05,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,637,69597.0,110.0
+2024-05,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,210,140250.0,680.0
+2024-05,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,235,107111.0,460.0
+2024-05,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,277,133941.5,490.0
+2024-05,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,475,112500.0,240.0
+2024-05,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,377,70556.5,190.0
+2024-05,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,303,93434.0,310.0
+2024-05,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,331,26364.0,80.0
+2024-05,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,457,43248.75,95.0
+2024-05,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,290,46296.0,160.0
+2024-06,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1152,56897.5,50.0
+2024-06,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,609,45675.0,75.0
+2024-06,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,311,165375.0,540.0
+2024-06,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1873,37173.0,20.0
+2024-06,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,938,46260.0,50.0
+2024-06,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,599,29787.5,50.0
+2024-06,SKU-107,Jira Masino Rice 25kg,Staples & Grains,153,369215.0,2450.0
+2024-06,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,634,102159.75,165.0
+2024-06,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,351,125298.0,360.0
+2024-06,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,484,149513.0,310.0
+2024-06,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,663,16225.0,25.0
+2024-06,SKU-112,Sugar 1kg,Cooking Essentials,735,76030.5,105.0
+2024-06,SKU-113,Tokla Gold Tea 250g,Beverages,433,67968.0,160.0
+2024-06,SKU-114,Coca-Cola 2.25L,Beverages,491,120887.5,250.0
+2024-06,SKU-115,Aquafina Mineral Water 1L,Beverages,1132,27791.25,25.0
+2024-06,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,457,29201.25,65.0
+2024-06,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,367,48093.75,135.0
+2024-06,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,476,67584.5,145.0
+2024-06,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,916,58188.0,65.0
+2024-06,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,724,61438.0,85.0
+2024-06,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,816,56637.0,70.0
+2024-06,SKU-122,Century Garam Masala 100g,Spices & Condiments,397,47202.0,120.0
+2024-06,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,498,54400.5,110.0
+2024-06,SKU-124,Dabur Honey 250g,Spices & Condiments,256,75387.25,295.0
+2024-06,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1139,50537.25,45.0
+2024-06,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,998,39662.0,40.0
+2024-06,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,613,66511.5,110.0
+2024-06,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,193,130288.0,680.0
+2024-06,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,225,102212.0,460.0
+2024-06,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,254,124117.0,490.0
+2024-06,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,497,118308.0,240.0
+2024-06,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,351,65892.0,190.0
+2024-06,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,328,99417.0,310.0
+2024-06,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,321,25404.0,80.0
+2024-06,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,480,44802.0,95.0
+2024-06,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,308,48640.0,160.0
+2024-07,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1051,52030.0,50.0
+2024-07,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,628,46837.5,75.0
+2024-07,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,320,170046.0,540.0
+2024-07,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,2038,40166.0,20.0
+2024-07,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,914,45535.0,50.0
+2024-07,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,628,31130.0,50.0
+2024-07,SKU-107,Jira Masino Rice 25kg,Staples & Grains,162,394940.0,2450.0
+2024-07,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,611,99561.0,165.0
+2024-07,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,379,135828.0,360.0
+2024-07,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,529,161029.5,310.0
+2024-07,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,669,16650.0,25.0
+2024-07,SKU-112,Sugar 1kg,Cooking Essentials,713,73925.25,105.0
+2024-07,SKU-113,Tokla Gold Tea 250g,Beverages,449,70792.0,160.0
+2024-07,SKU-114,Coca-Cola 2.25L,Beverages,505,126025.0,250.0
+2024-07,SKU-115,Aquafina Mineral Water 1L,Beverages,1228,30381.25,25.0
+2024-07,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,472,30254.25,65.0
+2024-07,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,355,47223.0,135.0
+2024-07,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,462,65967.75,145.0
+2024-07,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,843,54151.5,65.0
+2024-07,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,698,58688.25,85.0
+2024-07,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,853,58887.5,70.0
+2024-07,SKU-122,Century Garam Masala 100g,Spices & Condiments,399,47514.0,120.0
+2024-07,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,522,56523.5,110.0
+2024-07,SKU-124,Dabur Honey 250g,Spices & Condiments,266,77054.0,295.0
+2024-07,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1237,55239.75,45.0
+2024-07,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1093,43294.0,40.0
+2024-07,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,627,67793.0,110.0
+2024-07,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,205,136782.0,680.0
+2024-07,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,233,106168.0,460.0
+2024-07,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,272,131712.0,490.0
+2024-07,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,537,126180.0,240.0
+2024-07,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,360,66376.5,190.0
+2024-07,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,325,100285.0,310.0
+2024-07,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,345,26992.0,80.0
+2024-07,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,477,44612.0,95.0
+2024-07,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,314,49376.0,160.0
+2024-08,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1264,60630.0,50.0
+2024-08,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,713,51011.25,75.0
+2024-08,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,366,190458.0,540.0
+2024-08,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,2319,44105.0,20.0
+2024-08,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,1179,56660.0,50.0
+2024-08,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,662,31560.0,50.0
+2024-08,SKU-107,Jira Masino Rice 25kg,Staples & Grains,184,435855.0,2450.0
+2024-08,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,736,115153.5,165.0
+2024-08,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,425,147402.0,360.0
+2024-08,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,619,182466.0,310.0
+2024-08,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,812,19480.0,25.0
+2024-08,SKU-112,Sugar 1kg,Cooking Essentials,892,90069.0,105.0
+2024-08,SKU-113,Tokla Gold Tea 250g,Beverages,541,82944.0,160.0
+2024-08,SKU-114,Coca-Cola 2.25L,Beverages,564,135575.0,250.0
+2024-08,SKU-115,Aquafina Mineral Water 1L,Beverages,1322,31733.75,25.0
+2024-08,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,521,32500.0,65.0
+2024-08,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,438,57145.5,135.0
+2024-08,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,538,75523.25,145.0
+2024-08,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1030,63852.75,65.0
+2024-08,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,808,65369.25,85.0
+2024-08,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,921,62034.0,70.0
+2024-08,SKU-122,Century Garam Masala 100g,Spices & Condiments,492,56412.0,120.0
+2024-08,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,590,62133.5,110.0
+2024-08,SKU-124,Dabur Honey 250g,Spices & Condiments,296,84561.75,295.0
+2024-08,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1409,60741.0,45.0
+2024-08,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1223,46764.0,40.0
+2024-08,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,804,84540.5,110.0
+2024-08,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,232,151198.0,680.0
+2024-08,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,266,118220.0,460.0
+2024-08,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,331,153590.5,490.0
+2024-08,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,595,136476.0,240.0
+2024-08,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,390,70737.0,190.0
+2024-08,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,394,116529.0,310.0
+2024-08,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,400,30612.0,80.0
+2024-08,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,525,47913.25,95.0
+2024-08,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,344,52856.0,160.0
+2024-09,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1123,54747.5,50.0
+2024-09,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,670,48851.25,75.0
+2024-09,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,336,176229.0,540.0
+2024-09,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1982,38981.0,20.0
+2024-09,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,1060,51212.5,50.0
+2024-09,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,640,30900.0,50.0
+2024-09,SKU-107,Jira Masino Rice 25kg,Staples & Grains,175,415397.5,2450.0
+2024-09,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,655,105278.25,165.0
+2024-09,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,407,142650.0,360.0
+2024-09,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,554,166671.5,310.0
+2024-09,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,740,17930.0,25.0
+2024-09,SKU-112,Sugar 1kg,Cooking Essentials,813,83023.5,105.0
+2024-09,SKU-113,Tokla Gold Tea 250g,Beverages,465,71776.0,160.0
+2024-09,SKU-114,Coca-Cola 2.25L,Beverages,502,123375.0,250.0
+2024-09,SKU-115,Aquafina Mineral Water 1L,Beverages,1169,28493.75,25.0
+2024-09,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,471,29916.25,65.0
+2024-09,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,401,52616.25,135.0
+2024-09,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,494,70267.0,145.0
+2024-09,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,928,58217.25,65.0
+2024-09,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,816,67311.5,85.0
+2024-09,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,866,58894.5,70.0
+2024-09,SKU-122,Century Garam Masala 100g,Spices & Condiments,432,50232.0,120.0
+2024-09,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,551,59202.0,110.0
+2024-09,SKU-124,Dabur Honey 250g,Spices & Condiments,274,79060.0,295.0
+2024-09,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1149,50712.75,45.0
+2024-09,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1118,43088.0,40.0
+2024-09,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,728,77847.0,110.0
+2024-09,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,200,133416.0,680.0
+2024-09,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,245,108399.0,460.0
+2024-09,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,287,136514.0,490.0
+2024-09,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,558,130596.0,240.0
+2024-09,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,363,66984.5,190.0
+2024-09,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,350,105694.5,310.0
+2024-09,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,358,27920.0,80.0
+2024-09,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,497,45709.25,95.0
+2024-09,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,321,50024.0,160.0
+2024-10,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1538,72575.0,50.0
+2024-10,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,818,57135.0,75.0
+2024-10,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,441,223317.0,540.0
+2024-10,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,2234,42078.0,20.0
+2024-10,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,1092,50942.5,50.0
+2024-10,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,694,32525.0,50.0
+2024-10,SKU-107,Jira Masino Rice 25kg,Staples & Grains,243,551372.5,2450.0
+2024-10,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,828,127586.25,165.0
+2024-10,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,519,175014.0,360.0
+2024-10,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,709,206088.0,310.0
+2024-10,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,942,21993.75,25.0
+2024-10,SKU-112,Sugar 1kg,Cooking Essentials,1064,104364.75,105.0
+2024-10,SKU-113,Tokla Gold Tea 250g,Beverages,597,89208.0,160.0
+2024-10,SKU-114,Coca-Cola 2.25L,Beverages,513,119412.5,250.0
+2024-10,SKU-115,Aquafina Mineral Water 1L,Beverages,1204,28322.5,25.0
+2024-10,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,570,34472.75,65.0
+2024-10,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,455,57375.0,135.0
+2024-10,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,599,80772.25,145.0
+2024-10,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1211,73017.75,65.0
+2024-10,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,983,78085.25,85.0
+2024-10,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,1116,73731.0,70.0
+2024-10,SKU-122,Century Garam Masala 100g,Spices & Condiments,582,64782.0,120.0
+2024-10,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,745,77302.5,110.0
+2024-10,SKU-124,Dabur Honey 250g,Spices & Condiments,343,94680.25,295.0
+2024-10,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1382,58083.75,45.0
+2024-10,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1180,44086.0,40.0
+2024-10,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,899,92576.0,110.0
+2024-10,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,251,157998.0,680.0
+2024-10,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,285,122452.0,460.0
+2024-10,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,333,153027.0,490.0
+2024-10,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,613,138600.0,240.0
+2024-10,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,488,86393.0,190.0
+2024-10,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,387,112328.5,310.0
+2024-10,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,430,32504.0,80.0
+2024-10,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,593,52506.5,95.0
+2024-10,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,376,56560.0,160.0
+2024-11,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1404,66317.5,50.0
+2024-11,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,800,56992.5,75.0
+2024-11,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,409,207387.0,540.0
+2024-11,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,2151,40206.0,20.0
+2024-11,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,1053,49612.5,50.0
+2024-11,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,626,29622.5,50.0
+2024-11,SKU-107,Jira Masino Rice 25kg,Staples & Grains,215,493797.5,2450.0
+2024-11,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,802,124987.5,165.0
+2024-11,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,493,167166.0,360.0
+2024-11,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,614,178079.5,310.0
+2024-11,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,842,19922.5,25.0
+2024-11,SKU-112,Sugar 1kg,Cooking Essentials,922,91612.5,105.0
+2024-11,SKU-113,Tokla Gold Tea 250g,Beverages,568,85888.0,160.0
+2024-11,SKU-114,Coca-Cola 2.25L,Beverages,488,116162.5,250.0
+2024-11,SKU-115,Aquafina Mineral Water 1L,Beverages,1051,24910.0,25.0
+2024-11,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,554,34141.25,65.0
+2024-11,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,428,54486.0,135.0
+2024-11,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,553,75820.5,145.0
+2024-11,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1072,65767.0,65.0
+2024-11,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,895,72199.0,85.0
+2024-11,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,1032,68358.5,70.0
+2024-11,SKU-122,Century Garam Masala 100g,Spices & Condiments,539,61080.0,120.0
+2024-11,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,653,67655.5,110.0
+2024-11,SKU-124,Dabur Honey 250g,Spices & Condiments,321,88647.5,295.0
+2024-11,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1287,54882.0,45.0
+2024-11,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1062,40308.0,40.0
+2024-11,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,848,87890.0,110.0
+2024-11,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,249,158440.0,680.0
+2024-11,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,287,124384.0,460.0
+2024-11,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,303,140605.5,490.0
+2024-11,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,573,130920.0,240.0
+2024-11,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,423,75734.0,190.0
+2024-11,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,363,105973.5,310.0
+2024-11,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,383,29112.0,80.0
+2024-11,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,569,51081.5,95.0
+2024-11,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,350,52784.0,160.0
+2024-12,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1164,57767.5,50.0
+2024-12,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,669,49402.5,75.0
+2024-12,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,315,168966.0,540.0
+2024-12,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1768,35061.0,20.0
+2024-12,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,922,45600.0,50.0
+2024-12,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,545,26797.5,50.0
+2024-12,SKU-107,Jira Masino Rice 25kg,Staples & Grains,173,415642.5,2450.0
+2024-12,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,623,101961.75,165.0
+2024-12,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,367,131400.0,360.0
+2024-12,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,501,152706.0,310.0
+2024-12,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,693,17136.25,25.0
+2024-12,SKU-112,Sugar 1kg,Cooking Essentials,752,78314.25,105.0
+2024-12,SKU-113,Tokla Gold Tea 250g,Beverages,459,71720.0,160.0
+2024-12,SKU-114,Coca-Cola 2.25L,Beverages,227,56200.0,250.0
+2024-12,SKU-115,Aquafina Mineral Water 1L,Beverages,541,13236.25,25.0
+2024-12,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,470,30416.75,65.0
+2024-12,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,386,51205.5,135.0
+2024-12,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,452,64880.25,145.0
+2024-12,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,976,62796.5,65.0
+2024-12,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,838,70639.25,85.0
+2024-12,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,869,60266.5,70.0
+2024-12,SKU-122,Century Garam Masala 100g,Spices & Condiments,414,48864.0,120.0
+2024-12,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,491,53421.5,110.0
+2024-12,SKU-124,Dabur Honey 250g,Spices & Condiments,271,79487.75,295.0
+2024-12,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1032,46233.0,45.0
+2024-12,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,967,38124.0,40.0
+2024-12,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,668,72044.5,110.0
+2024-12,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,203,135048.0,680.0
+2024-12,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,240,108376.0,460.0
+2024-12,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,279,135460.5,490.0
+2024-12,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,469,110472.0,240.0
+2024-12,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,365,68371.5,190.0
+2024-12,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,304,93837.0,310.0
+2024-12,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,350,27636.0,80.0
+2024-12,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,497,46203.25,95.0
+2024-12,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,308,48480.0,160.0
+2025-01,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1255,61890.0,50.0
+2025-01,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,694,54780.0,80.0
+2025-01,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,334,185856.75,565.0
+2025-01,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1757,34691.0,20.0
+2025-01,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,888,43832.5,50.0
+2025-01,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,592,28722.5,50.0
+2025-01,SKU-107,Jira Masino Rice 25kg,Staples & Grains,188,473522.5,2570.0
+2025-01,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,638,109786.25,175.0
+2025-01,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,376,139555.0,380.0
+2025-01,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,532,169828.75,325.0
+2025-01,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,667,16421.25,25.0
+2025-01,SKU-112,Sugar 1kg,Cooking Essentials,739,80338.5,110.0
+2025-01,SKU-113,Tokla Gold Tea 250g,Beverages,465,78310.5,170.0
+2025-01,SKU-114,Coca-Cola 2.25L,Beverages,214,54808.0,260.0
+2025-01,SKU-115,Aquafina Mineral Water 1L,Beverages,517,12822.5,25.0
+2025-01,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,499,33904.5,70.0
+2025-01,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,383,53130.0,140.0
+2025-01,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,500,73987.5,150.0
+2025-01,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,964,66542.0,70.0
+2025-01,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,868,80783.25,95.0
+2025-01,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,888,66120.0,75.0
+2025-01,SKU-122,Century Garam Masala 100g,Spices & Condiments,403,49500.0,125.0
+2025-01,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,540,60938.5,115.0
+2025-01,SKU-124,Dabur Honey 250g,Spices & Condiments,280,84940.0,310.0
+2025-01,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1109,54792.5,50.0
+2025-01,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,929,36556.0,40.0
+2025-01,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,692,78292.0,115.0
+2025-01,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,221,155135.0,710.0
+2025-01,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,258,120216.0,480.0
+2025-01,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,285,143710.75,515.0
+2025-01,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,488,119850.0,250.0
+2025-01,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,377,73360.0,200.0
+2025-01,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,320,102781.25,325.0
+2025-01,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,339,28364.5,85.0
+2025-01,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,459,45570.0,100.0
+2025-01,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,302,50787.5,170.0
+2025-02,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1090,54047.5,50.0
+2025-02,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,608,48116.0,80.0
+2025-02,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,288,161138.0,565.0
+2025-02,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1550,30754.0,20.0
+2025-02,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,778,38490.0,50.0
+2025-02,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,518,25497.5,50.0
+2025-02,SKU-107,Jira Masino Rice 25kg,Staples & Grains,153,388198.5,2570.0
+2025-02,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,566,97562.5,175.0
+2025-02,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,321,119757.0,380.0
+2025-02,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,450,145210.0,325.0
+2025-02,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,625,15360.0,25.0
+2025-02,SKU-112,Sugar 1kg,Cooking Essentials,690,74558.0,110.0
+2025-02,SKU-113,Tokla Gold Tea 250g,Beverages,392,65671.0,170.0
+2025-02,SKU-114,Coca-Cola 2.25L,Beverages,199,50843.0,260.0
+2025-02,SKU-115,Aquafina Mineral Water 1L,Beverages,482,11902.5,25.0
+2025-02,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,430,29767.5,70.0
+2025-02,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,346,48321.0,140.0
+2025-02,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,426,63240.0,150.0
+2025-02,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,854,59440.5,70.0
+2025-02,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,713,66984.5,95.0
+2025-02,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,776,57412.5,75.0
+2025-02,SKU-122,Century Garam Masala 100g,Spices & Condiments,379,46862.5,125.0
+2025-02,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,474,53601.5,115.0
+2025-02,SKU-124,Dabur Honey 250g,Spices & Condiments,251,77267.5,310.0
+2025-02,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1015,50045.0,50.0
+2025-02,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,900,35218.0,40.0
+2025-02,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,621,69828.0,115.0
+2025-02,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,190,132876.5,710.0
+2025-02,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,209,99984.0,480.0
+2025-02,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,234,118475.75,515.0
+2025-02,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,413,101787.5,250.0
+2025-02,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,326,63920.0,200.0
+2025-02,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,276,88091.25,325.0
+2025-02,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,312,25908.0,85.0
+2025-02,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,450,44325.0,100.0
+2025-02,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,286,47846.5,170.0
+2025-03,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1345,64815.0,50.0
+2025-03,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,755,57940.0,80.0
+2025-03,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,363,195179.25,565.0
+2025-03,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1994,38711.0,20.0
+2025-03,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,978,47132.5,50.0
+2025-03,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,621,29895.0,50.0
+2025-03,SKU-107,Jira Masino Rice 25kg,Staples & Grains,199,488942.5,2570.0
+2025-03,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,745,124468.75,175.0
+2025-03,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,443,161177.0,380.0
+2025-03,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,598,185900.0,325.0
+2025-03,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,765,18327.5,25.0
+2025-03,SKU-112,Sugar 1kg,Cooking Essentials,935,98835.0,110.0
+2025-03,SKU-113,Tokla Gold Tea 250g,Beverages,550,89683.5,170.0
+2025-03,SKU-114,Coca-Cola 2.25L,Beverages,554,139529.0,260.0
+2025-03,SKU-115,Aquafina Mineral Water 1L,Beverages,1322,31840.0,25.0
+2025-03,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,512,34310.5,70.0
+2025-03,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,432,58709.0,140.0
+2025-03,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,534,77287.5,150.0
+2025-03,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1036,69629.0,70.0
+2025-03,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,911,83353.0,95.0
+2025-03,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,1001,71685.0,75.0
+2025-03,SKU-122,Century Garam Masala 100g,Spices & Condiments,468,56431.25,125.0
+2025-03,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,609,68028.25,115.0
+2025-03,SKU-124,Dabur Honey 250g,Spices & Condiments,296,88598.0,310.0
+2025-03,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1301,62847.5,50.0
+2025-03,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1019,39102.0,40.0
+2025-03,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,745,82478.0,115.0
+2025-03,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,227,156306.5,710.0
+2025-03,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,278,128160.0,480.0
+2025-03,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,304,150843.5,515.0
+2025-03,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,551,132337.5,250.0
+2025-03,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,426,81960.0,200.0
+2025-03,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,356,111702.5,325.0
+2025-03,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,379,31250.25,85.0
+2025-03,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,540,51690.0,100.0
+2025-03,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,335,54927.0,170.0
+2025-04,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1261,60945.0,50.0
+2025-04,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,709,54044.0,80.0
+2025-04,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,337,183794.5,565.0
+2025-04,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1984,38401.0,20.0
+2025-04,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,925,44775.0,50.0
+2025-04,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,598,28550.0,50.0
+2025-04,SKU-107,Jira Masino Rice 25kg,Staples & Grains,193,474165.0,2570.0
+2025-04,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,664,112358.75,175.0
+2025-04,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,426,156389.0,380.0
+2025-04,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,588,183365.0,325.0
+2025-04,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,771,18520.0,25.0
+2025-04,SKU-112,Sugar 1kg,Cooking Essentials,795,83974.0,110.0
+2025-04,SKU-113,Tokla Gold Tea 250g,Beverages,489,79781.0,170.0
+2025-04,SKU-114,Coca-Cola 2.25L,Beverages,550,138346.0,260.0
+2025-04,SKU-115,Aquafina Mineral Water 1L,Beverages,1251,30336.25,25.0
+2025-04,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,513,34629.0,70.0
+2025-04,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,382,52052.0,140.0
+2025-04,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,496,71827.5,150.0
+2025-04,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,974,66223.5,70.0
+2025-04,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,853,78636.25,95.0
+2025-04,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,908,65493.75,75.0
+2025-04,SKU-122,Century Garam Masala 100g,Spices & Condiments,441,53112.5,125.0
+2025-04,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,578,64336.75,115.0
+2025-04,SKU-124,Dabur Honey 250g,Spices & Condiments,278,83793.0,310.0
+2025-04,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1141,55460.0,50.0
+2025-04,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1005,38772.0,40.0
+2025-04,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,731,81483.25,115.0
+2025-04,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,222,151443.0,710.0
+2025-04,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,273,126384.0,480.0
+2025-04,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,278,137814.0,515.0
+2025-04,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,510,123625.0,250.0
+2025-04,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,403,77830.0,200.0
+2025-04,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,333,105007.5,325.0
+2025-04,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,373,30442.75,85.0
+2025-04,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,501,48365.0,100.0
+2025-04,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,312,51093.5,170.0
+2025-05,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1180,58425.0,50.0
+2025-05,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,681,53812.0,80.0
+2025-05,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,315,176845.0,565.0
+2025-05,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1945,38238.0,20.0
+2025-05,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,995,48565.0,50.0
+2025-05,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,580,28415.0,50.0
+2025-05,SKU-107,Jira Masino Rice 25kg,Staples & Grains,164,415697.5,2570.0
+2025-05,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,585,100747.5,175.0
+2025-05,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,370,137446.0,380.0
+2025-05,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,544,173761.25,325.0
+2025-05,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,704,17225.0,25.0
+2025-05,SKU-112,Sugar 1kg,Cooking Essentials,763,83930.0,110.0
+2025-05,SKU-113,Tokla Gold Tea 250g,Beverages,448,75539.5,170.0
+2025-05,SKU-114,Coca-Cola 2.25L,Beverages,528,135746.0,260.0
+2025-05,SKU-115,Aquafina Mineral Water 1L,Beverages,1225,30052.5,25.0
+2025-05,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,500,34331.5,70.0
+2025-05,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,392,54278.0,140.0
+2025-05,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,508,74317.5,150.0
+2025-05,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,866,60270.0,70.0
+2025-05,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,815,76864.5,95.0
+2025-05,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,864,63922.5,75.0
+2025-05,SKU-122,Century Garam Masala 100g,Spices & Condiments,407,49618.75,125.0
+2025-05,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,511,58253.25,115.0
+2025-05,SKU-124,Dabur Honey 250g,Spices & Condiments,261,80073.0,310.0
+2025-05,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1151,56682.5,50.0
+2025-05,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,993,39088.0,40.0
+2025-05,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,656,74652.25,115.0
+2025-05,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,218,153111.5,710.0
+2025-05,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,239,114336.0,480.0
+2025-05,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,276,138869.75,515.0
+2025-05,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,525,130337.5,250.0
+2025-05,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,347,69160.0,200.0
+2025-05,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,321,102878.75,325.0
+2025-05,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,339,28220.0,85.0
+2025-05,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,511,49640.0,100.0
+2025-05,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,306,51280.5,170.0
+2025-06,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,958,47537.5,50.0
+2025-06,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,527,41532.0,80.0
+2025-06,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,274,153369.25,565.0
+2025-06,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1744,34343.0,20.0
+2025-06,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,811,40020.0,50.0
+2025-06,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,550,27310.0,50.0
+2025-06,SKU-107,Jira Masino Rice 25kg,Staples & Grains,146,371236.5,2570.0
+2025-06,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,546,94185.0,175.0
+2025-06,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,319,119244.0,380.0
+2025-06,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,446,143243.75,325.0
+2025-06,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,578,14317.5,25.0
+2025-06,SKU-112,Sugar 1kg,Cooking Essentials,663,72110.5,110.0
+2025-06,SKU-113,Tokla Gold Tea 250g,Beverages,380,64005.0,170.0
+2025-06,SKU-114,Coca-Cola 2.25L,Beverages,459,118625.0,260.0
+2025-06,SKU-115,Aquafina Mineral Water 1L,Beverages,1057,26013.75,25.0
+2025-06,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,392,27275.5,70.0
+2025-06,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,319,44345.0,140.0
+2025-06,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,405,60750.0,150.0
+2025-06,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,753,52500.0,70.0
+2025-06,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,633,59151.75,95.0
+2025-06,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,717,53257.5,75.0
+2025-06,SKU-122,Century Garam Masala 100g,Spices & Condiments,360,44468.75,125.0
+2025-06,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,446,50163.0,115.0
+2025-06,SKU-124,Dabur Honey 250g,Spices & Condiments,238,71780.5,310.0
+2025-06,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1115,54180.0,50.0
+2025-06,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,975,38546.0,40.0
+2025-06,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,562,63347.75,115.0
+2025-06,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,167,117079.0,710.0
+2025-06,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,212,100056.0,480.0
+2025-06,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,240,121385.5,515.0
+2025-06,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,450,110812.5,250.0
+2025-06,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,311,60980.0,200.0
+2025-06,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,315,99807.5,325.0
+2025-06,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,299,25096.25,85.0
+2025-06,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,426,41700.0,100.0
+2025-06,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,283,47821.0,170.0
+2025-07,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1006,49257.5,50.0
+2025-07,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,591,46696.0,80.0
+2025-07,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,283,157974.0,565.0
+2025-07,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1733,34465.0,20.0
+2025-07,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,860,42265.0,50.0
+2025-07,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,551,27285.0,50.0
+2025-07,SKU-107,Jira Masino Rice 25kg,Staples & Grains,141,355688.0,2570.0
+2025-07,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,564,97518.75,175.0
+2025-07,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,316,118484.0,380.0
+2025-07,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,459,148135.0,325.0
+2025-07,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,595,14628.75,25.0
+2025-07,SKU-112,Sugar 1kg,Cooking Essentials,685,73496.5,110.0
+2025-07,SKU-113,Tokla Gold Tea 250g,Beverages,410,68731.0,170.0
+2025-07,SKU-114,Coca-Cola 2.25L,Beverages,456,117143.0,260.0
+2025-07,SKU-115,Aquafina Mineral Water 1L,Beverages,1058,26098.75,25.0
+2025-07,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,419,28948.5,70.0
+2025-07,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,351,48342.0,140.0
+2025-07,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,406,59625.0,150.0
+2025-07,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,782,54495.0,70.0
+2025-07,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,641,60443.75,95.0
+2025-07,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,760,56760.0,75.0
+2025-07,SKU-122,Century Garam Masala 100g,Spices & Condiments,383,47081.25,125.0
+2025-07,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,457,52129.5,115.0
+2025-07,SKU-124,Dabur Honey 250g,Spices & Condiments,252,76973.0,310.0
+2025-07,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1051,51877.5,50.0
+2025-07,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,892,35332.0,40.0
+2025-07,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,566,64273.5,115.0
+2025-07,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,182,127906.5,710.0
+2025-07,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,213,100248.0,480.0
+2025-07,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,242,122698.75,515.0
+2025-07,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,463,113987.5,250.0
+2025-07,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,301,59580.0,200.0
+2025-07,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,324,104780.0,325.0
+2025-07,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,311,26120.5,85.0
+2025-07,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,399,39475.0,100.0
+2025-07,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,284,47719.0,170.0
+2025-08,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1121,53632.5,50.0
+2025-08,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,637,49272.0,80.0
+2025-08,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,321,173652.75,565.0
+2025-08,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1884,36012.0,20.0
+2025-08,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,984,47110.0,50.0
+2025-08,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,626,30062.5,50.0
+2025-08,SKU-107,Jira Masino Rice 25kg,Staples & Grains,167,412485.0,2570.0
+2025-08,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,658,109698.75,175.0
+2025-08,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,399,145464.0,380.0
+2025-08,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,514,161151.25,325.0
+2025-08,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,705,16792.5,25.0
+2025-08,SKU-112,Sugar 1kg,Cooking Essentials,799,84595.5,110.0
+2025-08,SKU-113,Tokla Gold Tea 250g,Beverages,464,75531.0,170.0
+2025-08,SKU-114,Coca-Cola 2.25L,Beverages,555,138216.0,260.0
+2025-08,SKU-115,Aquafina Mineral Water 1L,Beverages,1167,28100.0,25.0
+2025-08,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,476,31955.0,70.0
+2025-08,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,366,49364.0,140.0
+2025-08,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,471,67612.5,150.0
+2025-08,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,874,58768.5,70.0
+2025-08,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,786,71696.5,95.0
+2025-08,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,785,56812.5,75.0
+2025-08,SKU-122,Century Garam Masala 100g,Spices & Condiments,457,55012.5,125.0
+2025-08,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,532,58460.25,115.0
+2025-08,SKU-124,Dabur Honey 250g,Spices & Condiments,264,78538.5,310.0
+2025-08,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1263,60777.5,50.0
+2025-08,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1037,39902.0,40.0
+2025-08,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,697,76544.0,115.0
+2025-08,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,203,138663.0,710.0
+2025-08,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,230,106344.0,480.0
+2025-08,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,257,126896.0,515.0
+2025-08,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,532,128000.0,250.0
+2025-08,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,338,64960.0,200.0
+2025-08,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,351,109070.0,325.0
+2025-08,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,360,29048.75,85.0
+2025-08,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,491,47540.0,100.0
+2025-08,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,316,51416.5,170.0
+2025-09,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,985,48095.0,50.0
+2025-09,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,612,47844.0,80.0
+2025-09,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,294,162352.75,565.0
+2025-09,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1791,34787.0,20.0
+2025-09,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,887,43105.0,50.0
+2025-09,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,565,27387.5,50.0
+2025-09,SKU-107,Jira Masino Rice 25kg,Staples & Grains,152,379203.5,2570.0
+2025-09,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,583,98586.25,175.0
+2025-09,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,351,130530.0,380.0
+2025-09,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,514,160956.25,325.0
+2025-09,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,651,15757.5,25.0
+2025-09,SKU-112,Sugar 1kg,Cooking Essentials,733,78314.5,110.0
+2025-09,SKU-113,Tokla Gold Tea 250g,Beverages,423,70295.0,170.0
+2025-09,SKU-114,Coca-Cola 2.25L,Beverages,472,119847.0,260.0
+2025-09,SKU-115,Aquafina Mineral Water 1L,Beverages,1115,26983.75,25.0
+2025-09,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,414,28301.0,70.0
+2025-09,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,336,46165.0,140.0
+2025-09,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,431,63262.5,150.0
+2025-09,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,827,56406.0,70.0
+2025-09,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,681,63065.75,95.0
+2025-09,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,761,55560.0,75.0
+2025-09,SKU-122,Century Garam Masala 100g,Spices & Condiments,389,47018.75,125.0
+2025-09,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,485,54452.5,115.0
+2025-09,SKU-124,Dabur Honey 250g,Spices & Condiments,258,77872.0,310.0
+2025-09,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1123,54635.0,50.0
+2025-09,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,962,37422.0,40.0
+2025-09,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,632,70242.0,115.0
+2025-09,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,189,131101.5,710.0
+2025-09,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,212,99816.0,480.0
+2025-09,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,255,129136.25,515.0
+2025-09,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,495,121212.5,250.0
+2025-09,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,324,62510.0,200.0
+2025-09,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,323,102732.5,325.0
+2025-09,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,332,27565.5,85.0
+2025-09,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,432,42070.0,100.0
+2025-09,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,276,45832.0,170.0
+2025-10,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1377,63807.5,50.0
+2025-10,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,749,55788.0,80.0
+2025-10,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,389,205660.0,565.0
+2025-10,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,2051,38044.0,20.0
+2025-10,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,1022,47932.5,50.0
+2025-10,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,621,28972.5,50.0
+2025-10,SKU-107,Jira Masino Rice 25kg,Staples & Grains,210,503977.0,2570.0
+2025-10,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,750,122027.5,175.0
+2025-10,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,446,156522.0,380.0
+2025-10,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,637,193017.5,325.0
+2025-10,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,838,19713.75,25.0
+2025-10,SKU-112,Sugar 1kg,Cooking Essentials,909,93296.5,110.0
+2025-10,SKU-113,Tokla Gold Tea 250g,Beverages,524,83121.5,170.0
+2025-10,SKU-114,Coca-Cola 2.25L,Beverages,432,105664.0,260.0
+2025-10,SKU-115,Aquafina Mineral Water 1L,Beverages,1097,25766.25,25.0
+2025-10,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,525,34611.5,70.0
+2025-10,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,418,54670.0,140.0
+2025-10,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,534,74760.0,150.0
+2025-10,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1023,66605.0,70.0
+2025-10,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,867,77144.75,95.0
+2025-10,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,963,67578.75,75.0
+2025-10,SKU-122,Century Garam Masala 100g,Spices & Condiments,496,58212.5,125.0
+2025-10,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,649,70196.0,115.0
+2025-10,SKU-124,Dabur Honey 250g,Spices & Condiments,311,90241.0,310.0
+2025-10,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1222,57017.5,50.0
+2025-10,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,1080,40342.0,40.0
+2025-10,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,810,87474.75,115.0
+2025-10,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,238,159146.5,710.0
+2025-10,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,265,119136.0,480.0
+2025-10,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,309,148320.0,515.0
+2025-10,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,538,126575.0,250.0
+2025-10,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,422,79090.0,200.0
+2025-10,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,318,97028.75,325.0
+2025-10,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,384,30710.5,85.0
+2025-10,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,524,49170.0,100.0
+2025-10,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,334,53252.5,170.0
+2025-11,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1236,58382.5,50.0
+2025-11,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,676,51344.0,80.0
+2025-11,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,350,185630.75,565.0
+2025-11,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1874,35314.0,20.0
+2025-11,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,954,45302.5,50.0
+2025-11,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,546,25802.5,50.0
+2025-11,SKU-107,Jira Masino Rice 25kg,Staples & Grains,199,484316.5,2570.0
+2025-11,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,686,112892.5,175.0
+2025-11,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,435,156009.0,380.0
+2025-11,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,572,175483.75,325.0
+2025-11,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,803,19060.0,25.0
+2025-11,SKU-112,Sugar 1kg,Cooking Essentials,843,87554.5,110.0
+2025-11,SKU-113,Tokla Gold Tea 250g,Beverages,487,77860.0,170.0
+2025-11,SKU-114,Coca-Cola 2.25L,Beverages,418,102037.0,260.0
+2025-11,SKU-115,Aquafina Mineral Water 1L,Beverages,1032,24360.0,25.0
+2025-11,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,499,33187.0,70.0
+2025-11,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,391,51919.0,140.0
+2025-11,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,468,66172.5,150.0
+2025-11,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,1025,68159.0,70.0
+2025-11,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,843,75078.5,95.0
+2025-11,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,901,63457.5,75.0
+2025-11,SKU-122,Century Garam Masala 100g,Spices & Condiments,496,58637.5,125.0
+2025-11,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,583,62571.5,115.0
+2025-11,SKU-124,Dabur Honey 250g,Spices & Condiments,278,81530.0,310.0
+2025-11,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,1164,54870.0,50.0
+2025-11,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,983,36966.0,40.0
+2025-11,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,733,79470.75,115.0
+2025-11,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,209,140935.0,710.0
+2025-11,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,252,113736.0,480.0
+2025-11,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,291,142011.25,515.0
+2025-11,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,521,123737.5,250.0
+2025-11,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,394,74720.0,200.0
+2025-11,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,324,99255.0,325.0
+2025-11,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,351,28245.5,85.0
+2025-11,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,512,48505.0,100.0
+2025-11,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,309,50039.5,170.0
+2025-12,SKU-101,DDC Standard Milk 500ml,Dairy & Bakery,1075,53127.5,50.0
+2025-12,SKU-102,Nanglo White Bread 400g,Dairy & Bakery,593,47296.0,80.0
+2025-12,SKU-103,Local Farm Eggs (Crate of 30),Dairy & Bakery,275,154471.0,565.0
+2025-12,SKU-104,Wai Wai Chicken Noodles 75g,Noodles & Snacks,1544,30443.0,20.0
+2025-12,SKU-105,Current Hot & Spicy Noodles 100g,Noodles & Snacks,786,38955.0,50.0
+2025-12,SKU-106,Lays Classic Salted 52g,Noodles & Snacks,499,24612.5,50.0
+2025-12,SKU-107,Jira Masino Rice 25kg,Staples & Grains,152,386142.5,2570.0
+2025-12,SKU-108,Musuro Dal (Red Lentils) 1kg,Staples & Grains,554,95007.5,175.0
+2025-12,SKU-109,Gyan Chakki Atta 5kg,Staples & Grains,337,127262.0,380.0
+2025-12,SKU-110,Dhara Mustard Oil 1L,Cooking Essentials,433,139327.5,325.0
+2025-12,SKU-111,Aayo Noon (Iodized Salt) 1kg,Cooking Essentials,588,14630.0,25.0
+2025-12,SKU-112,Sugar 1kg,Cooking Essentials,659,72154.5,110.0
+2025-12,SKU-113,Tokla Gold Tea 250g,Beverages,387,65331.0,170.0
+2025-12,SKU-114,Coca-Cola 2.25L,Beverages,200,51480.0,260.0
+2025-12,SKU-115,Aquafina Mineral Water 1L,Beverages,477,11775.0,25.0
+2025-12,SKU-116,Dettol Bathing Soap 100g,Personal Care & Household,435,30191.0,70.0
+2025-12,SKU-117,Close-Up Toothpaste 150g,Personal Care & Household,338,47068.0,140.0
+2025-12,SKU-118,Wheel Detergent Powder 1kg,Personal Care & Household,428,63307.5,150.0
+2025-12,SKU-119,Mustang Red Potatoes 1kg,Fresh Produce & Vegetables,849,58992.5,70.0
+2025-12,SKU-120,Red Onions 1kg,Fresh Produce & Vegetables,720,67535.5,95.0
+2025-12,SKU-121,Local Hybrid Tomatoes 1kg,Fresh Produce & Vegetables,777,57888.75,75.0
+2025-12,SKU-122,Century Garam Masala 100g,Spices & Condiments,367,45406.25,125.0
+2025-12,SKU-123,Century Turmeric Powder (Besar) 200g,Spices & Condiments,460,52526.25,115.0
+2025-12,SKU-124,Dabur Honey 250g,Spices & Condiments,250,76058.5,310.0
+2025-12,SKU-125,Nebico Thin Arrowroot Biscuits 200g,Biscuits & Confectionery,938,46540.0,50.0
+2025-12,SKU-126,Britannia Good Day Cashew 100g,Biscuits & Confectionery,879,34610.0,40.0
+2025-12,SKU-127,Cadbury Dairy Milk Chocolate 50g,Biscuits & Confectionery,576,64906.0,115.0
+2025-12,SKU-128,Pampers Baby Dry Diapers (Medium 20s),Baby & Health Care,181,126948.0,710.0
+2025-12,SKU-129,Nestle Cerelac Wheat Apple 300g,Baby & Health Care,214,100752.0,480.0
+2025-12,SKU-130,Horlicks Classic Malt 500g,Baby & Health Care,241,121823.25,515.0
+2025-12,SKU-131,Valley Cold Store Chicken Momo (20 pcs),Frozen & Ready-to-Eat,420,104350.0,250.0
+2025-12,SKU-132,Safal Frozen Green Peas 500g,Frozen & Ready-to-Eat,322,63790.0,200.0
+2025-12,SKU-133,Valley Cold Store Chicken Sausage 500g,Frozen & Ready-to-Eat,267,85767.5,325.0
+2025-12,SKU-134,Natraj HB Pencils (Pack of 10),Stationery & General Merchandise,314,25971.75,85.0
+2025-12,SKU-135,Copy / Exercise Notebook 160 Pages,Stationery & General Merchandise,417,41295.0,100.0
+2025-12,SKU-136,Eveready AA Alkaline Batteries (Pack of 4),Stationery & General Merchandise,267,44710.0,170.0
