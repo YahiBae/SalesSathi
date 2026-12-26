@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { supabase } from '../lib/supabase'
+import Reports from './Reports'
 
 type Month = { month: string; units: number; revenue: number }
 type Sale = { id: string; receipt_no: number; total: number; payment_method: string; created_at: string }
@@ -77,6 +78,7 @@ export default function Dashboard({ businessId }: { businessId: string }) {
         ))}
         {!sales.length && <p className="text-stone-500">No sales yet.</p>}
       </div>
+      <Reports businessId={businessId} />
     </section>
   )
 }
