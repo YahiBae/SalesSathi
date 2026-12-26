@@ -1,17 +1,22 @@
 import { useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
 import { supabase } from '../lib/supabase'
+import Dashboard from './Dashboard'
 import POS from './POS'
 import Products from './Products'
+import Forecast from './Forecast'
+import Purchases from './Purchases'
 
 type Membership = { role: string; businesses: { id: string; name: string } }
+type Tab = 'dashboard' | 'pos' | 'products' | 'forecast' | 'purchases'
+const tabs: Record<Tab, string> = { dashboard: 'Dashboard', pos: 'Point of sale', products: 'Products', forecast: 'Forecast', purchases: 'Purchases' }
 
 export default function Home({ userId }: { userId: string }) {
   const [member, setMember] = useState<Membership | null>()
   const [name, setName] = useState('')
   const [error, setError] = useState('')
   const [version, setVersion] = useState(0)
-  const [tab, setTab] = useState<'pos' | 'products'>('pos')
+  const [tab, setTab] = useState<Tab>('pos')
 
   useEffect(() => {
     supabase.from('business_members')
@@ -51,17 +56,19 @@ export default function Home({ userId }: { userId: string }) {
             <h1 className="text-2xl font-semibold">{member.businesses.name}</h1>
             <p className="text-stone-600">Signed in as {member.role}</p>
             <nav className="mt-4 flex gap-4 border-b border-stone-200">
-              {(['pos', 'products'] as const).map(t => (
+              {(Object.keys(tabs) as Tab[]).map(t => (
                 <button key={t} onClick={() => setTab(t)}
                   className={`pb-2 text-sm ${tab === t ? 'border-b-2 border-emerald-800 font-medium' : 'text-stone-500'}`}>
-                  {t === 'pos' ? 'Point of sale' : 'Products'}
+                  {tabs[t]}
                 </button>
               ))}
             </nav>
           </div>
-          {tab === 'pos'
-            ? <POS businessId={member.businesses.id} businessName={member.businesses.name} />
-            : <Products businessId={member.businesses.id} isOwner={member.role === 'owner'} />}
+          {tab === 'dashboard' && <Dashboard businessId={member.businesses.id} />}
+          {tab === 'pos' && <POS businessId={member.businesses.id} businessName={member.businesses.name} />}
+          {tab === 'products' && <Products businessId={member.businesses.id} isOwner={member.role === 'owner'} />}
+          {tab === 'forecast' && <Forecast businessId={member.businesses.id} />}
+          {tab === 'purchases' && member.role === 'owner' && <Purchases businessId={member.businesses.id} />}
         </>
       )}
       <button className="mt-8 text-sm underline print:hidden" onClick={() => supabase.auth.signOut()}>Log out</button>
