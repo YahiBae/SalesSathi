@@ -77,7 +77,7 @@ export default function Products({ businessId, isOwner }: { businessId: string; 
 
   return (
     <section className="mt-6 space-y-4">
-      <h2 className="text-lg font-semibold">Products</h2>
+      
       {error && <p className="text-sm text-red-700">{error}</p>}
 
       {isOwner && (
