@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
 import { supabase } from '../lib/supabase'
+import POS from './POS'
+import Products from './Products'
 
 type Membership = { role: string; businesses: { id: string; name: string } }
 
@@ -9,6 +11,7 @@ export default function Home({ userId }: { userId: string }) {
   const [name, setName] = useState('')
   const [error, setError] = useState('')
   const [version, setVersion] = useState(0)
+  const [tab, setTab] = useState<'pos' | 'products'>('pos')
 
   useEffect(() => {
     supabase.from('business_members')
@@ -44,11 +47,24 @@ export default function Home({ userId }: { userId: string }) {
       )}
       {member && (
         <>
-          <h1 className="text-2xl font-semibold">{member.businesses.name}</h1>
-          <p className="text-stone-600">Signed in as {member.role}</p>
+          <div className="print:hidden">
+            <h1 className="text-2xl font-semibold">{member.businesses.name}</h1>
+            <p className="text-stone-600">Signed in as {member.role}</p>
+            <nav className="mt-4 flex gap-4 border-b border-stone-200">
+              {(['pos', 'products'] as const).map(t => (
+                <button key={t} onClick={() => setTab(t)}
+                  className={`pb-2 text-sm ${tab === t ? 'border-b-2 border-emerald-800 font-medium' : 'text-stone-500'}`}>
+                  {t === 'pos' ? 'Point of sale' : 'Products'}
+                </button>
+              ))}
+            </nav>
+          </div>
+          {tab === 'pos'
+            ? <POS businessId={member.businesses.id} businessName={member.businesses.name} />
+            : <Products businessId={member.businesses.id} isOwner={member.role === 'owner'} />}
         </>
       )}
-      <button className="mt-8 text-sm underline" onClick={() => supabase.auth.signOut()}>Log out</button>
+      <button className="mt-8 text-sm underline print:hidden" onClick={() => supabase.auth.signOut()}>Log out</button>
     </main>
   )
 }
