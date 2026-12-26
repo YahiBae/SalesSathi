@@ -2,14 +2,19 @@ import { useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
 import { supabase } from '../lib/supabase'
 import Dashboard from './Dashboard'
+import Forecast from './Forecast'
 import POS from './POS'
 import Products from './Products'
-import Forecast from './Forecast'
 import Purchases from './Purchases'
+import Team from './Team'
 
 type Membership = { role: string; businesses: { id: string; name: string } }
-type Tab = 'dashboard' | 'pos' | 'products' | 'forecast' | 'purchases'
-const tabs: Record<Tab, string> = { dashboard: 'Dashboard', pos: 'Point of sale', products: 'Products', forecast: 'Forecast', purchases: 'Purchases' }
+type Tab = 'dashboard' | 'pos' | 'products' | 'forecast' | 'purchases' | 'team'
+const tabs: Record<Tab, string> = {
+  dashboard: 'Dashboard', pos: 'Point of sale', products: 'Products',
+  forecast: 'Forecast', purchases: 'Purchases', team: 'Team',
+}
+const cashierTabs: Tab[] = ['pos', 'products']
 
 export default function Home({ userId }: { userId: string }) {
   const [member, setMember] = useState<Membership | null>()
@@ -37,6 +42,10 @@ export default function Home({ userId }: { userId: string }) {
     else setVersion(v => v + 1)
   }
 
+  const isOwner = member?.role === 'owner'
+  const visible = isOwner ? (Object.keys(tabs) as Tab[]) : cashierTabs
+  const id = member?.businesses.id ?? ''
+
   return (
     <main className="min-h-screen bg-stone-50 p-8 text-stone-900">
       {error && <p className="mb-4 text-sm text-red-700">{error}</p>}
@@ -44,6 +53,7 @@ export default function Home({ userId }: { userId: string }) {
       {member === null && (
         <form onSubmit={createBusiness} className="max-w-sm space-y-3">
           <h1 className="text-xl font-semibold">Set up your business</h1>
+          <p className="text-sm text-stone-600">Joining as a cashier? Don't create one. Ask the owner to add you, then refresh.</p>
           <input className="w-full rounded-md border border-stone-300 bg-white px-3 py-2"
             placeholder="Business name" required minLength={2} maxLength={100}
             value={name} onChange={e => setName(e.target.value)} />
@@ -56,7 +66,7 @@ export default function Home({ userId }: { userId: string }) {
             <h1 className="text-2xl font-semibold">{member.businesses.name}</h1>
             <p className="text-stone-600">Signed in as {member.role}</p>
             <nav className="mt-4 flex gap-4 border-b border-stone-200">
-              {(Object.keys(tabs) as Tab[]).map(t => (
+              {visible.map(t => (
                 <button key={t} onClick={() => setTab(t)}
                   className={`pb-2 text-sm ${tab === t ? 'border-b-2 border-emerald-800 font-medium' : 'text-stone-500'}`}>
                   {tabs[t]}
@@ -64,11 +74,12 @@ export default function Home({ userId }: { userId: string }) {
               ))}
             </nav>
           </div>
-          {tab === 'dashboard' && <Dashboard businessId={member.businesses.id} />}
-          {tab === 'pos' && <POS businessId={member.businesses.id} businessName={member.businesses.name} />}
-          {tab === 'products' && <Products businessId={member.businesses.id} isOwner={member.role === 'owner'} />}
-          {tab === 'forecast' && <Forecast businessId={member.businesses.id} />}
-          {tab === 'purchases' && member.role === 'owner' && <Purchases businessId={member.businesses.id} />}
+          {tab === 'pos' && <POS businessId={id} businessName={member.businesses.name} />}
+          {tab === 'products' && <Products businessId={id} isOwner={isOwner} />}
+          {isOwner && tab === 'dashboard' && <Dashboard businessId={id} />}
+          {isOwner && tab === 'forecast' && <Forecast businessId={id} />}
+          {isOwner && tab === 'purchases' && <Purchases businessId={id} />}
+          {isOwner && tab === 'team' && <Team businessId={id} />}
         </>
       )}
       <button className="mt-8 text-sm underline print:hidden" onClick={() => supabase.auth.signOut()}>Log out</button>
