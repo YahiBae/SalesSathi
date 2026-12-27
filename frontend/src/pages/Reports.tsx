@@ -65,7 +65,7 @@ export default function Reports({ businessId }: { businessId: string }) {
 
   return (
     <>
-      <div className="rounded-md border border-amber-300 bg-amber-50 p-4 text-sm">
+      <div className="border border-stone-200 border-l-4 border-l-amber-500 bg-white p-4 text-sm">
         <h2 className="font-semibold">Low stock ({low.length})</h2>
         {low.map(p => (
           <p key={p.id}>{p.name}: {p.stock} left, reorder level {p.reorder_level}</p>
